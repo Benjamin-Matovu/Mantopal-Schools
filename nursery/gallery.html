@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mantopal Schools — Nursery Gallery</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../assets/css/styles.css" />
+</head>
+<body>
+  <div class="sticky-header-group">
+    <div class="announcement-bar" id="announcementBar">
+      <div class="container announcement-inner">
+        <span class="announcement-pill">Admissions 2027</span>
+        <p>Now enrolling for <strong>Mantopal Daycare &amp; Nursery</strong> and <strong>Mantopal Primary School</strong>. Open Morning: April 18!</p>
+        <a href="../pages/admissions.html" class="announcement-link">Apply or Book a Visit &rarr;</a>
+        <button type="button" class="announcement-close" id="closeAnnouncement" aria-label="Dismiss announcement">&times;</button>
+      </div>
+    </div>
+
+    <header class="site-header" id="siteHeader">
+      <div class="container nav-container">
+        <a href="../index.html" class="brand">
+          <svg class="brand-crest" viewBox="0 0 48 48" fill="none" aria-hidden="true">
+            <path d="M24 3L42 10V23C42 34.2 34.2 42.3 24 45C13.8 42.3 6 34.2 6 23V10L24 3Z" fill="#1D63DC" stroke="#FFFFFF" stroke-width="2.5"/>
+            <path d="M24 3L42 10V23C42 34.2 34.2 42.3 24 45V3Z" fill="#1B7A43"/>
+            <circle cx="24" cy="22" r="10.5" fill="#FFFFFF"/>
+            <path d="M17.5 27V17.5L24 23L30.5 17.5V27" stroke="#D62828" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+          <div class="brand-text">
+            <span class="brand-name">Mantopal Schools</span>
+            <span class="brand-tagline">Primary, Daycare and Nursery</span>
+          </div>
+        </a>
+
+        <nav class="main-nav" id="mainNav" aria-label="Main Navigation">
+          <div class="nav-dropdown">
+            <button type="button" class="dropdown-trigger nav-pill-nursery active-route-blue" aria-expanded="false">
+              Daycare &amp; Nursery
+              <svg class="dropdown-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+            </button>
+            <div class="dropdown-menu dropdown-blue">
+              <a href="../nursery/index.html" class="dropdown-item">
+                <span class="dd-text"><strong>Overview &amp; Classes</strong><span>Daycare, Baby, Middle &amp; Top</span></span>
+              </a>
+              <a href="../nursery/events.html" class="dropdown-item">
+                <span class="dd-text"><strong>Nursery Events</strong><span>Picnics &amp; open mornings</span></span>
+              </a>
+              <a href="../nursery/gallery.html" class="dropdown-item">
+                <span class="dd-text"><strong>Nursery Gallery</strong><span>Classrooms &amp; play yards</span></span>
+              </a>
+            </div>
+          </div>
+
+          <div class="nav-dropdown">
+            <button type="button" class="dropdown-trigger nav-pill-primary" aria-expanded="false">
+              Primary School
+              <svg class="dropdown-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+            </button>
+            <div class="dropdown-menu dropdown-green">
+              <a href="../primary/index.html" class="dropdown-item">
+                <span class="dd-text"><strong>Academics</strong><span>Lower, Middle &amp; Upper (P1–P7)</span></span>
+              </a>
+              <a href="../primary/clubs.html" class="dropdown-item">
+                <span class="dd-text"><strong>Clubs &amp; Houses</strong><span>STEM, arts &amp; sports</span></span>
+              </a>
+              <a href="../primary/events.html" class="dropdown-item">
+                <span class="dd-text"><strong>Primary Events</strong><span>Sports Day &amp; Science Fair</span></span>
+              </a>
+              <a href="../primary/gallery.html" class="dropdown-item">
+                <span class="dd-text"><strong>Primary Gallery</strong><span>Labs, garden &amp; fields</span></span>
+              </a>
+            </div>
+          </div>
+
+          <a href="../pages/events.html" class="nav-link-plain">Events</a>
+        </nav>
+
+        <div class="nav-actions">
+          <a href="../pages/admissions.html?campus=nursery" class="btn btn-red btn-sm">Admissions</a>
+          <button type="button" class="hamburger" id="hamburgerBtn" aria-label="Toggle navigation menu" aria-expanded="false">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+          </button>
+        </div>
+      </div>
+    </header>
+  </div>
+
+  <main>
+    <section class="section-nursery">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow eyebrow-red">Inside Our Nursery Wing</span>
+          <h2>Daycare &amp; Nursery <span class="text-blue">Gallery</span></h2>
+          <p>Peek inside our cozy Red, Blue &amp; White learning corners and outdoor play spaces.</p>
+        </div>
+
+        <div class="gallery-grid">
+          <article class="gallery-card gallery-card-blue">
+            <div class="gallery-media-wrap"><svg viewBox="0 0 320 180" fill="none" class="gallery-svg">
+              <rect width="320" height="180" rx="14" fill="#EFF6FF"/>
+              <rect x="75" y="95" width="44" height="44" rx="6" fill="#D62828"/>
+              <rect x="125" y="95" width="44" height="44" rx="6" fill="#1D63DC"/>
+              <rect x="175" y="95" width="44" height="44" rx="6" fill="#FFFFFF" stroke="#1D63DC" stroke-width="3"/>
+              <rect x="102" y="48" width="44" height="44" rx="6" fill="#FFFFFF" stroke="#D62828" stroke-width="3"/>
+              <path d="M168 48L194 92H142L168 48Z" fill="#D62828"/>
+            </svg><div class="gallery-overlay"><span>Rainbow Block Corner</span><span class="gallery-overlay-pill">View ↗</span></div></div>
+            <div class="gallery-body">
+              <span class="gallery-tag tag-blue">Daycare &amp; Baby Class</span>
+              <h3>Rainbow Block Corner</h3>
+              <p>Toddlers building tall towers and learning balance in Baby Class.</p>
+            </div>
+          </article>
+
+          <article class="gallery-card gallery-card-blue">
+            <div class="gallery-media-wrap"><svg viewBox="0 0 320 180" fill="none" class="gallery-svg">
+              <rect width="320" height="180" rx="14" fill="#EFF6FF"/>
+              <rect x="70" y="34" width="180" height="112" rx="12" fill="#FFFFFF" stroke="#1D63DC" stroke-width="2.5"/>
+              <circle cx="122" cy="78" r="22" fill="#D62828" opacity="0.85"/>
+              <circle cx="166" cy="92" r="26" fill="#1D63DC" opacity="0.8"/>
+              <circle cx="204" cy="74" r="16" fill="#D62828" opacity="0.6"/>
+              <path d="M90 124C120 108 180 135 230 116" stroke="#1D63DC" stroke-width="5" stroke-linecap="round"/>
+            </svg><div class="gallery-overlay"><span>Little Hands Art Table</span><span class="gallery-overlay-pill">View ↗</span></div></div>
+            <div class="gallery-body">
+              <span class="gallery-tag tag-blue">Middle Class</span>
+              <h3>Little Hands Art Table</h3>
+              <p>Washable finger paints, sponge stamps, and big smiles every Wednesday.</p>
+            </div>
+          </article>
+
+          <article class="gallery-card gallery-card-blue">
+            <div class="gallery-media-wrap"><svg viewBox="0 0 320 180" fill="none" class="gallery-svg">
+              <rect width="320" height="180" rx="14" fill="#EFF6FF"/>
+              <circle cx="245" cy="48" r="18" fill="#1D63DC" opacity="0.2"/>
+              <path d="M248 36C239 38 234 48 238 56C242 63 251 66 259 62C250 62 244 54 245 45C245 41 247 38 248 36Z" fill="#1D63DC"/>
+              <rect x="65" y="96" width="190" height="40" rx="12" fill="#FFFFFF" stroke="#1D63DC" stroke-width="2.5"/>
+              <rect x="76" y="84" width="46" height="22" rx="8" fill="#D62828"/>
+              <path d="M126 96H246C251 96 255 100 255 105V136H126V96Z" fill="#DBEAFE"/>
+            </svg><div class="gallery-overlay"><span>Cozy Starlight Nap Room</span><span class="gallery-overlay-pill">View ↗</span></div></div>
+            <div class="gallery-body">
+              <span class="gallery-tag tag-blue">Little Stars Daycare</span>
+              <h3>Cozy Starlight Nap Room</h3>
+              <p>Soft lullabies and fresh personal cots for peaceful afternoon rest.</p>
+            </div>
+          </article>
+
+          <article class="gallery-card gallery-card-blue">
+            <div class="gallery-media-wrap"><svg viewBox="0 0 320 180" fill="none" class="gallery-svg">
+              <rect width="320" height="180" rx="14" fill="#EFF6FF"/>
+              <path d="M0 128C80 114 190 134 320 120V180H0V128Z" fill="#1D63DC"/>
+              <circle cx="160" cy="86" r="28" fill="#FFFFFF" stroke="#D62828" stroke-width="3"/>
+              <path d="M132 86H188M160 58V114" stroke="#1D63DC" stroke-width="2.5"/>
+              <circle cx="72" cy="52" r="14" fill="#D62828" opacity="0.85"/>
+            </svg><div class="gallery-overlay"><span>Shaded Sunshine Play Yard</span><span class="gallery-overlay-pill">View ↗</span></div></div>
+            <div class="gallery-body">
+              <span class="gallery-tag tag-blue">All Nursery Classes</span>
+              <h3>Shaded Sunshine Play Yard</h3>
+              <p>Cushioned turf, mini slides, and tricycles for safe outdoor giggles.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <a href="../index.html" class="brand">
+          <svg class="brand-crest" viewBox="0 0 48 48" fill="none" aria-hidden="true">
+            <path d="M24 3L42 10V23C42 34.2 34.2 42.3 24 45C13.8 42.3 6 34.2 6 23V10L24 3Z" fill="#1D63DC" stroke="#FFFFFF" stroke-width="2.5"/>
+            <path d="M24 3L42 10V23C42 34.2 34.2 42.3 24 45V3Z" fill="#1B7A43"/>
+            <circle cx="24" cy="22" r="10.5" fill="#FFFFFF"/>
+            <path d="M17.5 27V17.5L24 23L30.5 17.5V27" stroke="#D62828" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+          <div class="brand-text">
+            <span class="brand-name text-white">Mantopal Schools</span>
+            <span class="brand-tagline text-white-soft">Primary, Daycare and Nursery</span>
+          </div>
+        </a>
+        <p class="footer-address">
+          Mantopal Campus Road, Plot 14<br />
+          Open Monday–Friday, 7:30 AM – 5:30 PM
+        </p>
+      </div>
+
+      <div class="footer-links">
+        <h4>Daycare &amp; Nursery</h4>
+        <a href="../nursery/index.html">Nursery Overview &amp; Classes</a>
+        <a href="../nursery/events.html">Nursery Events</a>
+        <a href="../nursery/gallery.html">Nursery Gallery</a>
+      </div>
+
+      <div class="footer-links">
+        <h4>Primary &amp; Admissions</h4>
+        <a href="../primary/index.html">Primary Academics</a>
+        <a href="../primary/clubs.html">Clubs &amp; Houses</a>
+        <a href="../primary/gallery.html">Primary Gallery</a>
+        <a href="../pages/events.html">All School Events</a>
+        <a href="../pages/admissions.html">Admissions</a>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container footer-bottom-inner">
+        <span>&copy; 2026 Mantopal Schools. All rights reserved.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../assets/js/script.js"></script>
+</body>
+</html>
