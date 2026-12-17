@@ -18,6 +18,7 @@ A multi-page, responsive website for **Mantopal Schools**, built with **pure HTM
 ```text
 school/
 ├── index.html                 # Home page (Mantopal Schools overview + campus portals)
+├── 404.html                   # Custom 404 Page Not Found (used automatically by static hosts)
 ├── README.md                  # Handover documentation
 ├── assets/
 │   ├── css/
@@ -33,9 +34,11 @@ school/
 │   ├── clubs.html             # Filterable Primary clubs & Red vs. Green House scoreboard
 │   ├── events.html            # Primary upcoming events
 │   └── gallery.html           # Primary gallery
-└── pages/                     # Shared school-wide pages
+└── pages/                     # Shared school-wide & error pages
     ├── events.html            # Shared Events page with campus filters
-    └── admissions.html        # Admissions & Tour Inquiry page with liquid-glass toggle
+    ├── admissions.html        # Admissions & Tour Inquiry page with liquid-glass toggle
+    ├── 500.html               # Custom 500 Server Error / Maintenance page
+    └── offline.html           # Custom Offline / Connection Lost page
 ```
 
 ---

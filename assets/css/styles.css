@@ -1526,3 +1526,67 @@ a {
     grid-template-columns: 1fr;
   }
 }
+
+/* =========================================================
+   Custom Error Pages (404, 500, Offline)
+   ========================================================= */
+.error-section {
+  padding: 4.5rem 0 5.5rem;
+  background:
+    radial-gradient(circle at 15% 20%, rgba(29, 99, 220, 0.08), transparent 40%),
+    radial-gradient(circle at 85% 25%, rgba(27, 122, 67, 0.08), transparent 40%),
+    var(--white);
+  min-height: 62vh;
+  display: flex;
+  align-items: center;
+}
+
+.error-card {
+  max-width: 720px;
+  margin-inline: auto;
+  background: var(--white);
+  border: 2px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: 2.5rem 2rem;
+  text-align: center;
+  box-shadow: var(--shadow-md);
+}
+
+.error-illustration {
+  max-width: 260px;
+  margin: 0 auto 1.25rem;
+}
+
+.error-illustration svg {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.error-code {
+  font-size: clamp(2.8rem, 6vw, 4.2rem);
+  font-weight: 800;
+  line-height: 1;
+  margin-bottom: 0.5rem;
+  color: var(--red);
+}
+
+.error-card h1 {
+  font-size: clamp(1.5rem, 3vw, 2.05rem);
+  font-weight: 800;
+  margin-bottom: 0.75rem;
+}
+
+.error-card p {
+  color: var(--ink-muted);
+  max-width: 52ch;
+  margin: 0 auto 1.75rem;
+  font-size: 0.98rem;
+}
+
+.error-actions {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 0.85rem;
+}
