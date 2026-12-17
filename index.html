@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mantopal Schools</title>
+  <meta name="description" content="Mantopal Schools — Mantopal Daycare & Nursery School (Red, Blue & White) and Mantopal Primary School (Red, Green & White)." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/styles.css" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23D62828'/%3E%3Cpath d='M16 44V20l16 14 16-14v24' stroke='%23FFFFFF' stroke-width='6' stroke-linecap='round' stroke-linejoin='round' fill='none'/%3E%3C/svg%3E" />
+</head>
+<body>
+  <div class="sticky-header-group">
+    <div class="announcement-bar" id="announcementBar">
+      <div class="container announcement-inner">
+        <span class="announcement-pill">Admissions 2027</span>
+        <p>Now enrolling for <strong>Mantopal Daycare &amp; Nursery</strong> and <strong>Mantopal Primary School</strong>. Open Morning: April 18!</p>
+        <a href="pages/admissions.html" class="announcement-link">Apply or Book a Visit &rarr;</a>
+        <button type="button" class="announcement-close" id="closeAnnouncement" aria-label="Dismiss announcement">&times;</button>
+      </div>
+    </div>
+
+    <header class="site-header" id="siteHeader">
+      <div class="container nav-container">
+        <a href="index.html" class="brand">
+          <svg class="brand-crest" viewBox="0 0 48 48" fill="none" aria-hidden="true">
+            <path d="M24 3L42 10V23C42 34.2 34.2 42.3 24 45C13.8 42.3 6 34.2 6 23V10L24 3Z" fill="#1D63DC" stroke="#FFFFFF" stroke-width="2.5"/>
+            <path d="M24 3L42 10V23C42 34.2 34.2 42.3 24 45V3Z" fill="#1B7A43"/>
+            <circle cx="24" cy="22" r="10.5" fill="#FFFFFF"/>
+            <path d="M17.5 27V17.5L24 23L30.5 17.5V27" stroke="#D62828" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+          <div class="brand-text">
+            <span class="brand-name">Mantopal Schools</span>
+            <span class="brand-tagline">Primary, Daycare and Nursery</span>
+          </div>
+        </a>
+
+        <nav class="main-nav" id="mainNav" aria-label="Main Navigation">
+          <div class="nav-dropdown">
+            <button type="button" class="dropdown-trigger nav-pill-nursery" aria-expanded="false">
+              Daycare &amp; Nursery
+              <svg class="dropdown-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+            </button>
+            <div class="dropdown-menu dropdown-blue">
+              <a href="nursery/index.html">Nursery Overview &amp; Classes</a>
+              <a href="nursery/events.html">Nursery Events</a>
+              <a href="nursery/gallery.html">Nursery Gallery</a>
+            </div>
+          </div>
+
+          <div class="nav-dropdown">
+            <button type="button" class="dropdown-trigger nav-pill-primary" aria-expanded="false">
+              Primary School
+              <svg class="dropdown-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+            </button>
+            <div class="dropdown-menu dropdown-green">
+              <a href="primary/index.html">Primary Overview &amp; Academics</a>
+              <a href="primary/clubs.html">Clubs &amp; Houses</a>
+              <a href="primary/events.html">Primary Events</a>
+              <a href="primary/gallery.html">Primary Gallery</a>
+            </div>
+          </div>
+
+          <a href="pages/events.html" class="nav-link-plain">Events</a>
+        </nav>
+
+        <div class="nav-actions">
+          <a href="pages/admissions.html" class="btn btn-red btn-sm">Admissions</a>
+          <button type="button" class="hamburger" id="hamburgerBtn" aria-label="Toggle navigation menu" aria-expanded="false">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+          </button>
+        </div>
+      </div>
+    </header>
+  </div>
+
+  <main>
+    <section class="hero">
+      <div class="container">
+        <div class="hero-intro">
+          <h1><span class="text-red">Mantopal Schools</span></h1>
+          <p class="hero-lead">
+            One welcoming school community with two dedicated sides: gentle early care in <strong>Mantopal Daycare &amp; Nursery School</strong> and confident discovery in <strong>Mantopal Primary School</strong>.
+          </p>
+        </div>
+
+        <div class="campus-portals">
+          <!-- Daycare & Nursery Portal -->
+          <article class="portal-card portal-nursery">
+            <div class="portal-top">
+              <span class="portal-theme-badge badge-blue">6 Months – 5 Years</span>
+              <span class="color-dots" aria-label="Nursery colors: Red, Blue, White">
+                <i class="swatch-red"></i>
+                <i class="swatch-blue"></i>
+                <i class="swatch-white"></i>
+              </span>
+            </div>
+
+            <div class="portal-illustration">
+              <svg viewBox="0 0 360 150" fill="none" role="img" aria-label="Mantopal Daycare and Nursery School in red, blue, and white">
+                <rect width="360" height="150" rx="14" fill="#EFF6FF"/>
+                <path d="M42 44C42 38 47 33 53 33C55 33 56.8 33.5 58.3 34.4C60 30.2 64 27 69 27C75.5 27 81 32.5 81 39C81 39.4 81 39.7 80.9 40C84 41.2 86.2 44.2 86.2 47.8C86.2 52.3 82.5 56 78 56H46C41.6 56 38 52.4 38 48C38 46.2 39.8 44.6 42 44Z" fill="#FFFFFF"/>
+                <circle cx="305" cy="38" r="16" fill="#DBEAFE"/>
+                <circle cx="305" cy="38" r="10" fill="#D62828" opacity="0.9"/>
+                <path d="M0 118C90 100 180 128 270 114C315 107 340 112 360 116V150H0V118Z" fill="#1D63DC"/>
+                <rect x="110" y="62" width="140" height="64" rx="8" fill="#FFFFFF" stroke="#BFDBFE" stroke-width="2"/>
+                <path d="M100 66L180 28L260 66H100Z" fill="#D62828"/>
+                <circle cx="180" cy="49" r="7" fill="#FFFFFF"/>
+                <rect x="166" y="88" width="28" height="38" rx="14" fill="#1D63DC"/>
+                <rect x="124" y="82" width="26" height="22" rx="4" fill="#DBEAFE"/>
+                <rect x="210" y="82" width="26" height="22" rx="4" fill="#DBEAFE"/>
+                <rect x="44" y="96" width="24" height="24" rx="4" fill="#D62828"/>
+                <rect x="70" y="102" width="20" height="18" rx="4" fill="#FFFFFF" stroke="#1D63DC" stroke-width="2"/>
+                <rect x="285" y="94" width="24" height="24" rx="4" fill="#FFFFFF" stroke="#D62828" stroke-width="2"/>
+                <rect x="311" y="100" width="18" height="18" rx="4" fill="#D62828"/>
+              </svg>
+            </div>
+
+            <h2>Mantopal Daycare &amp; Nursery</h2>
+            <p>Gentle care, sensory discovery, songs, warm meals, and early-years readiness in a cozy <strong>Red, Blue &amp; White</strong> world.</p>
+
+            <div class="portal-quick-links">
+              <a href="nursery/index.html">Classes &amp; Rhythm</a>
+              <a href="nursery/events.html">Nursery Events</a>
+              <a href="nursery/gallery.html">Gallery</a>
+            </div>
+
+            <div class="portal-actions">
+              <a href="nursery/index.html" class="btn btn-blue">Visit Nursery Side &rarr;</a>
+              <a href="pages/admissions.html?campus=nursery" class="portal-text-link link-blue">Apply for Nursery</a>
+            </div>
+          </article>
+
+          <!-- Primary School Portal -->
+          <article class="portal-card portal-primary">
+            <div class="portal-top">
+              <span class="portal-theme-badge badge-green">Primary 1 – Primary 7</span>
+              <span class="color-dots" aria-label="Primary colors: Red, Green, White">
+                <i class="swatch-red"></i>
+                <i class="swatch-green"></i>
+                <i class="swatch-white"></i>
+              </span>
+            </div>
+
+            <div class="portal-illustration">
+              <svg viewBox="0 0 360 150" fill="none" role="img" aria-label="Mantopal Primary School in red, green, and white">
+                <rect width="360" height="150" rx="14" fill="#F2FBF5"/>
+                <circle cx="56" cy="38" r="15" fill="#FFE8E8"/>
+                <circle cx="56" cy="38" r="9" fill="#D62828" opacity="0.9"/>
+                <path d="M0 118C90 104 185 124 275 112C315 106 342 110 360 115V150H0V118Z" fill="#1B7A43"/>
+                <rect x="48" y="92" width="8" height="28" rx="3" fill="#6F4E37"/>
+                <circle cx="52" cy="84" r="16" fill="#1B7A43"/>
+                <circle cx="48" cy="80" r="3" fill="#D62828"/>
+                <rect x="304" y="94" width="8" height="26" rx="3" fill="#6F4E37"/>
+                <circle cx="308" cy="86" r="15" fill="#1B7A43"/>
+                <rect x="96" y="56" width="168" height="70" rx="8" fill="#FFFFFF" stroke="#BCE3CB" stroke-width="2"/>
+                <path d="M84 60L180 22L276 60H84Z" fill="#D62828"/>
+                <path d="M154 60L180 34L206 60H154Z" fill="#FFFFFF"/>
+                <circle cx="180" cy="49" r="6" fill="#FFE8E8" stroke="#D62828" stroke-width="1.5"/>
+                <rect x="110" y="74" width="20" height="24" rx="3" fill="#E7F5EC" stroke="#1B7A43" stroke-width="1.5"/>
+                <rect x="136" y="74" width="20" height="24" rx="3" fill="#E7F5EC" stroke="#1B7A43" stroke-width="1.5"/>
+                <rect x="204" y="74" width="20" height="24" rx="3" fill="#E7F5EC" stroke="#1B7A43" stroke-width="1.5"/>
+                <rect x="230" y="74" width="20" height="24" rx="3" fill="#E7F5EC" stroke="#1B7A43" stroke-width="1.5"/>
+                <path d="M167 126V94C167 87 173 81 180 81C187 81 193 87 193 94V126H167Z" fill="#D62828"/>
+              </svg>
+            </div>
+
+            <h2>Mantopal Primary School</h2>
+            <p>Strong literacy &amp; numeracy, STEM labs, sports houses, and character leadership in a vibrant <strong>Red, Green &amp; White</strong> campus.</p>
+
+            <div class="portal-quick-links">
+              <a href="primary/index.html">Academics</a>
+              <a href="primary/clubs.html">Clubs &amp; Houses</a>
+              <a href="primary/gallery.html">Gallery</a>
+            </div>
+
+            <div class="portal-actions">
+              <a href="primary/index.html" class="btn btn-green">Visit Primary Side &rarr;</a>
+              <a href="pages/admissions.html?campus=primary" class="portal-text-link link-green">Apply for Primary</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-events">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow eyebrow-red">Why Families Choose Mantopal</span>
+          <h2>Loved Across Both Campuses</h2>
+          <p>Explore our upcoming calendar or read what parents say about growing with Mantopal Schools.</p>
+        </div>
+
+        <div class="testimonials-grid">
+          <blockquote class="quote-card">
+            <p>"Our daughter started in Mantopal Daycare at 18 months and is now in Primary 2. The transition from the blue nursery wing to the green primary wing was seamless."</p>
+            <footer>
+              <div class="avatar avatar-blue">GN</div>
+              <div>
+                <strong>Grace N.</strong>
+                <span>Mantopal Parent (Daycare to P2)</span>
+              </div>
+            </footer>
+          </blockquote>
+
+          <blockquote class="quote-card">
+            <p>"The Nursery caregivers send updates and treat every child with so much patience. My twins run into Baby Class excited every morning."</p>
+            <footer>
+              <div class="avatar avatar-red">PM</div>
+              <div>
+                <strong>Patrick M.</strong>
+                <span>Nursery Parent (Baby Class)</span>
+              </div>
+            </footer>
+          </blockquote>
+
+          <blockquote class="quote-card">
+            <p>"Mantopal Primary balances strong academics with coding, music, and house sports. Our son gained so much confidence speaking on stage."</p>
+            <footer>
+              <div class="avatar avatar-green">AK</div>
+              <div>
+                <strong>Amina K.</strong>
+                <span>Primary Parent (P5)</span>
+              </div>
+            </footer>
+          </blockquote>
+        </div>
+
+        <div class="home-bottom-cta">
+          <a href="pages/events.html" class="btn btn-blue">View All School Events</a>
+          <a href="pages/admissions.html" class="btn btn-red">Admissions &rarr;</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <a href="index.html" class="brand">
+          <svg class="brand-crest" viewBox="0 0 48 48" fill="none" aria-hidden="true">
+            <path d="M24 3L42 10V23C42 34.2 34.2 42.3 24 45C13.8 42.3 6 34.2 6 23V10L24 3Z" fill="#1D63DC" stroke="#FFFFFF" stroke-width="2.5"/>
+            <path d="M24 3L42 10V23C42 34.2 34.2 42.3 24 45V3Z" fill="#1B7A43"/>
+            <circle cx="24" cy="22" r="10.5" fill="#FFFFFF"/>
+            <path d="M17.5 27V17.5L24 23L30.5 17.5V27" stroke="#D62828" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+          <div class="brand-text">
+            <span class="brand-name text-white">Mantopal Schools</span>
+            <span class="brand-tagline text-white-soft">Primary, Daycare and Nursery</span>
+          </div>
+        </a>
+        <p class="footer-address">
+          Mantopal Campus Road, Plot 14<br />
+          Open Monday–Friday, 7:30 AM – 5:30 PM
+        </p>
+      </div>
+
+      <div class="footer-links">
+        <h4>Daycare &amp; Nursery</h4>
+        <a href="nursery/index.html">Nursery Overview &amp; Classes</a>
+        <a href="nursery/events.html">Nursery Events</a>
+        <a href="nursery/gallery.html">Nursery Gallery</a>
+      </div>
+
+      <div class="footer-links">
+        <h4>Primary &amp; Admissions</h4>
+        <a href="primary/index.html">Primary Academics</a>
+        <a href="primary/clubs.html">Clubs &amp; Houses</a>
+        <a href="primary/gallery.html">Primary Gallery</a>
+        <a href="pages/events.html">All School Events</a>
+        <a href="pages/admissions.html">Admissions</a>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container footer-bottom-inner">
+        <span>&copy; 2026 Mantopal Schools. All rights reserved.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/script.js"></script>
+</body>
+</html>
