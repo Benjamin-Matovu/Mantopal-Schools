@@ -13,10 +13,21 @@
 <body>
   <div class="sticky-header-group">
     <div class="announcement-bar" id="announcementBar">
-      <div class="container announcement-inner">
-        <span class="announcement-pill">Admissions 2027</span>
-        <p>Now enrolling for <strong>Mantopal Daycare &amp; Nursery</strong> and <strong>Mantopal Primary School</strong>. Open Morning: April 18!</p>
-        <a href="pages/admissions.html" class="announcement-link">Apply or Book a Visit &rarr;</a>
+      <div class="container announcement-marquee-wrap">
+        <div class="marquee-viewport">
+          <div class="marquee-track">
+            <span class="marquee-item">
+              <span class="announcement-pill">Admissions 2027</span>
+              Now enrolling for <strong>Mantopal Daycare &amp; Nursery</strong> and <strong>Mantopal Primary School</strong> — Open Morning: April 18!
+              <a href="pages/admissions.html" class="announcement-link">Apply or Book a Visit &rarr;</a>
+            </span>
+            <span class="marquee-item" aria-hidden="true">
+              <span class="announcement-pill">Admissions 2027</span>
+              Now enrolling for <strong>Mantopal Daycare &amp; Nursery</strong> and <strong>Mantopal Primary School</strong> — Open Morning: April 18!
+              <a href="pages/admissions.html" class="announcement-link" tabindex="-1">Apply or Book a Visit &rarr;</a>
+            </span>
+          </div>
+        </div>
         <button type="button" class="announcement-close" id="closeAnnouncement" aria-label="Dismiss announcement">&times;</button>
       </div>
     </div>
