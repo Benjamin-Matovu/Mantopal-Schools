@@ -71,12 +71,17 @@ document.addEventListener("DOMContentLoaded", () => {
     }
   });
 
-  document.addEventListener("click", () => {
+  document.addEventListener("click", (e) => {
+    if (mainNav && mainNav.contains(e.target)) return;
     dropdowns.forEach((d) => {
       d.classList.remove("is-open");
       const btn = d.querySelector(".dropdown-trigger");
       if (btn) btn.setAttribute("aria-expanded", "false");
     });
+    if (mainNav && hamburgerBtn && !hamburgerBtn.contains(e.target)) {
+      mainNav.classList.remove("open");
+      hamburgerBtn.setAttribute("aria-expanded", "false");
+    }
   });
 
   document.addEventListener("keydown", (e) => {
@@ -391,5 +396,113 @@ document.addEventListener("DOMContentLoaded", () => {
       if (formCardContent) formCardContent.hidden = false;
       if (formSuccess) formSuccess.hidden = true;
     });
+  }
+});
+
+// =========================================================
+// Mouse-Tracking 3D Tilt & Spotlight + Campus Highlight Reel
+// =========================================================
+document.addEventListener("DOMContentLoaded", () => {
+  const interactiveCards = document.querySelectorAll(
+    ".portal-card, .gallery-card, .nursery-card, .club-card, .event-card, .quote-card"
+  );
+
+  interactiveCards.forEach((card) => {
+    card.classList.add("mouse-card");
+
+    card.addEventListener("mousemove", (e) => {
+      if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+      const rect = card.getBoundingClientRect();
+      const x = e.clientX - rect.left;
+      const y = e.clientY - rect.top;
+      const rotateY = ((x / rect.width) - 0.5) * 6;
+      const rotateX = ((y / rect.height) - 0.5) * -6;
+
+      card.style.setProperty("--mouse-x", `${x}px`);
+      card.style.setProperty("--mouse-y", `${y}px`);
+      card.style.transform = `perspective(900px) rotateX(${rotateX.toFixed(2)}deg) rotateY(${rotateY.toFixed(2)}deg) translateY(-4px)`;
+    });
+
+    card.addEventListener("mouseleave", () => {
+      card.style.transform = "";
+    });
+  });
+
+  // Campus Highlight Reel Mockup Player
+  const reelSlides = document.querySelectorAll(".reel-slide");
+  const reelPlayBtn = document.getElementById("reelPlayBtn");
+  const reelNextBtn = document.getElementById("reelNextBtn");
+  const reelPrevBtn = document.getElementById("reelPrevBtn");
+  const reelProgress = document.getElementById("reelProgress");
+  const reelCounter = document.getElementById("reelCounter");
+
+  if (reelSlides.length > 0) {
+    let idx = 0;
+    let playing = true;
+    let progress = 0;
+
+    const showSlide = (nextIdx) => {
+      idx = (nextIdx + reelSlides.length) % reelSlides.length;
+      reelSlides.forEach((s, i) => s.classList.toggle("active", i === idx));
+      if (reelCounter) reelCounter.textContent = `${idx + 1} / ${reelSlides.length}`;
+      progress = 0;
+      if (reelProgress) reelProgress.style.width = "0%";
+    };
+
+    setInterval(() => {
+      if (!playing) return;
+      progress += 5;
+      if (reelProgress) reelProgress.style.width = `${progress}%`;
+      if (progress >= 100) showSlide(idx + 1);
+    }, 200);
+
+    if (reelPlayBtn) {
+      reelPlayBtn.addEventListener("click", () => {
+        playing = !playing;
+        reelPlayBtn.textContent = playing ? "Pause" : "Play";
+      });
+    }
+    if (reelNextBtn) reelNextBtn.addEventListener("click", () => showSlide(idx + 1));
+    if (reelPrevBtn) reelPrevBtn.addEventListener("click", () => showSlide(idx - 1));
+  }
+});
+
+// =========================================================
+// Dribbble-Inspired Magnetic Buttons & Rotating Hero Keyword
+// =========================================================
+document.addEventListener("DOMContentLoaded", () => {
+  // Magnetic cursor pull on primary buttons
+  document.querySelectorAll(".btn").forEach((btn) => {
+    btn.addEventListener("mousemove", (e) => {
+      if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+      const rect = btn.getBoundingClientRect();
+      const dx = (e.clientX - (rect.left + rect.width / 2)) * 0.16;
+      const dy = (e.clientY - (rect.top + rect.height / 2)) * 0.18;
+      btn.style.transform = `translate(${dx.toFixed(1)}px, ${(dy - 2).toFixed(1)}px)`;
+    });
+
+    btn.addEventListener("mouseleave", () => {
+      btn.style.transform = "";
+    });
+  });
+
+  // Rotating Hero Keyword
+  const heroRotator = document.getElementById("heroRotator");
+  if (heroRotator) {
+    const phrases = [
+      { text: "Playful Daycare & Nursery", cls: "text-blue" },
+      { text: "Confident Primary Learning", cls: "text-green" },
+      { text: "Joyful Childhood Memories", cls: "text-red" },
+    ];
+    let pIdx = 0;
+
+    setInterval(() => {
+      heroRotator.classList.add("is-swapping");
+      setTimeout(() => {
+        pIdx = (pIdx + 1) % phrases.length;
+        heroRotator.textContent = phrases[pIdx].text;
+        heroRotator.className = `hero-rotator ${phrases[pIdx].cls}`;
+      }, 260);
+    }, 2800);
   }
 });
