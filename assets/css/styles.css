@@ -2341,6 +2341,8 @@ body {
 
 .marquee-viewport {
   overflow: hidden;
+  flex: 1;
+  min-width: 0;
   width: 100%;
   -webkit-mask-image: linear-gradient(to right, transparent 0%, #000 4%, #000 96%, transparent 100%);
   mask-image: linear-gradient(to right, transparent 0%, #000 4%, #000 96%, transparent 100%);
@@ -2348,10 +2350,21 @@ body {
 
 .marquee-track {
   display: flex;
+  flex-wrap: nowrap;
   align-items: center;
   width: max-content;
-  gap: 2.5rem;
-  animation: marqueeScroll 26s linear infinite;
+  gap: 3rem;
+  will-change: transform;
+  animation: marqueeScroll 22s linear infinite;
+}
+
+.marquee-item {
+  flex-shrink: 0;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.7rem;
+  white-space: nowrap;
+  font-size: 0.84rem;
 }
 
 .announcement-bar:hover .marquee-track,
