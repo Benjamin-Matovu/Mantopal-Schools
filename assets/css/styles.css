@@ -1782,14 +1782,16 @@ a {
 }
 
 @media (prefers-reduced-motion: reduce) {
-  *, *::before, *::after {
-    animation-duration: 0.01ms !important;
-    transition-duration: 0.01ms !important;
+  .hero-intro h1,
+  .hero-intro .hero-lead,
+  .campus-portals .portal-card {
+    animation: none !important;
   }
   .reveal-on-scroll {
     opacity: 1;
     filter: none;
     transform: none;
+    transition: none;
   }
 }
 
@@ -2355,7 +2357,7 @@ body {
   width: max-content;
   gap: 3rem;
   will-change: transform;
-  animation: marqueeScroll 22s linear infinite;
+  animation: marqueeScroll 28s linear infinite;
 }
 
 .marquee-item {
