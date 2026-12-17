@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mantopal Schools — Daycare &amp; Nursery</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../assets/css/styles.css" />
+</head>
+<body>
+  <div class="sticky-header-group">
+    <div class="announcement-bar" id="announcementBar">
+      <div class="container announcement-inner">
+        <span class="announcement-pill">Admissions 2027</span>
+        <p>Now enrolling for <strong>Mantopal Daycare &amp; Nursery</strong> and <strong>Mantopal Primary School</strong>. Open Morning: April 18!</p>
+        <a href="../pages/admissions.html" class="announcement-link">Apply or Book a Visit &rarr;</a>
+        <button type="button" class="announcement-close" id="closeAnnouncement" aria-label="Dismiss announcement">&times;</button>
+      </div>
+    </div>
+
+    <header class="site-header" id="siteHeader">
+      <div class="container nav-container">
+        <a href="../index.html" class="brand">
+          <svg class="brand-crest" viewBox="0 0 48 48" fill="none" aria-hidden="true">
+            <path d="M24 3L42 10V23C42 34.2 34.2 42.3 24 45C13.8 42.3 6 34.2 6 23V10L24 3Z" fill="#1D63DC" stroke="#FFFFFF" stroke-width="2.5"/>
+            <path d="M24 3L42 10V23C42 34.2 34.2 42.3 24 45V3Z" fill="#1B7A43"/>
+            <circle cx="24" cy="22" r="10.5" fill="#FFFFFF"/>
+            <path d="M17.5 27V17.5L24 23L30.5 17.5V27" stroke="#D62828" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+          <div class="brand-text">
+            <span class="brand-name">Mantopal Schools</span>
+            <span class="brand-tagline">Primary, Daycare and Nursery</span>
+          </div>
+        </a>
+
+        <nav class="main-nav" id="mainNav" aria-label="Main Navigation">
+          <div class="nav-dropdown">
+            <button type="button" class="dropdown-trigger nav-pill-nursery active-route-blue" aria-expanded="false">
+              Daycare &amp; Nursery
+              <svg class="dropdown-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+            </button>
+            <div class="dropdown-menu dropdown-blue">
+              <a href="../nursery/index.html" class="dropdown-item">
+                <span class="dd-text"><strong>Overview &amp; Classes</strong><span>Daycare, Baby, Middle &amp; Top</span></span>
+              </a>
+              <a href="../nursery/events.html" class="dropdown-item">
+                <span class="dd-text"><strong>Nursery Events</strong><span>Picnics &amp; open mornings</span></span>
+              </a>
+              <a href="../nursery/gallery.html" class="dropdown-item">
+                <span class="dd-text"><strong>Nursery Gallery</strong><span>Classrooms &amp; play yards</span></span>
+              </a>
+            </div>
+          </div>
+
+          <div class="nav-dropdown">
+            <button type="button" class="dropdown-trigger nav-pill-primary" aria-expanded="false">
+              Primary School
+              <svg class="dropdown-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+            </button>
+            <div class="dropdown-menu dropdown-green">
+              <a href="../primary/index.html" class="dropdown-item">
+                <span class="dd-text"><strong>Academics</strong><span>Lower, Middle &amp; Upper (P1–P7)</span></span>
+              </a>
+              <a href="../primary/clubs.html" class="dropdown-item">
+                <span class="dd-text"><strong>Clubs &amp; Houses</strong><span>STEM, arts &amp; sports</span></span>
+              </a>
+              <a href="../primary/events.html" class="dropdown-item">
+                <span class="dd-text"><strong>Primary Events</strong><span>Sports Day &amp; Science Fair</span></span>
+              </a>
+              <a href="../primary/gallery.html" class="dropdown-item">
+                <span class="dd-text"><strong>Primary Gallery</strong><span>Labs, garden &amp; fields</span></span>
+              </a>
+            </div>
+          </div>
+
+          <a href="../pages/events.html" class="nav-link-plain">Events</a>
+        </nav>
+
+        <div class="nav-actions">
+          <a href="../pages/admissions.html?campus=nursery" class="btn btn-red btn-sm">Admissions</a>
+          <button type="button" class="hamburger" id="hamburgerBtn" aria-label="Toggle navigation menu" aria-expanded="false">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+          </button>
+        </div>
+      </div>
+    </header>
+  </div>
+
+  <main>
+    <section class="section-nursery">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow eyebrow-blue">Mantopal Daycare &amp; Nursery School</span>
+          <h2>Safe, Playful &amp; Full of <span class="text-blue">Wonder</span></h2>
+          <p>Designed for ages 6 months to 5 years in a bright <strong>Red, Blue &amp; White</strong> environment where every giggle, nap, and discovery is cherished.</p>
+        </div>
+
+        <div class="nursery-programs-grid">
+          <article class="nursery-card nursery-card-blue">
+            <span class="nursery-age">6 Mos – 2 Yrs</span>
+            <h3>Little Stars Daycare</h3>
+            <p>A calm, loving home-away-from-home with soft sensory play, gentle lullabies, and individualized feeding and nap schedules.</p>
+            <ul class="nursery-list">
+              <li>1:3 Caregiver Ratio</li>
+              <li>Daily Parent Photo Updates</li>
+              <li>Dedicated Cozy Nap Room</li>
+            </ul>
+          </article>
+
+          <article class="nursery-card nursery-card-red">
+            <span class="nursery-age">Ages 2 – 3</span>
+            <h3>Baby Class</h3>
+            <p>Play-based discovery where toddlers build early vocabulary, motor skills, sharing habits, and joyful confidence.</p>
+            <ul class="nursery-list">
+              <li>Songs &amp; Fingerplay</li>
+              <li>Color &amp; Shape Sorting</li>
+              <li>Safe Soft-Play Yard</li>
+            </ul>
+          </article>
+
+          <article class="nursery-card nursery-card-blue">
+            <span class="nursery-age">Ages 3 – 4</span>
+            <h3>Middle Class</h3>
+            <p>Curious minds explore jolly phonics, storytelling, counting games, finger painting, and imaginative role-play corners.</p>
+            <ul class="nursery-list">
+              <li>Early Phonics &amp; Rhymes</li>
+              <li>Water &amp; Sand Play</li>
+              <li>Mini-Chef Fridays</li>
+            </ul>
+          </article>
+
+          <article class="nursery-card nursery-card-red">
+            <span class="nursery-age">Ages 4 – 5</span>
+            <h3>Top Class (Pre-Primary)</h3>
+            <p>Gentle, joyful readiness for Primary School—building early reading, number bonds, teamwork, and proud independence.</p>
+            <ul class="nursery-list">
+              <li>Guided Reading Circles</li>
+              <li>Number Bonds &amp; Puzzles</li>
+              <li>Primary Transition Visits</li>
+            </ul>
+          </article>
+        </div>
+
+        <div class="rhythm-box">
+          <div class="rhythm-header">
+            <div>
+              <span class="eyebrow eyebrow-red">A Day at Mantopal Nursery</span>
+              <h3>Gentle Daily Rhythm</h3>
+            </div>
+            <p class="rhythm-sub">Click any time of day to see what our little learners are up to.</p>
+          </div>
+
+          <div class="rhythm-grid">
+            <div class="rhythm-tabs" role="tablist" aria-label="Nursery Daily Schedule">
+              <button type="button" class="rhythm-tab active" role="tab" aria-selected="true"
+                data-time="7:30 – 8:45 AM"
+                data-title="Warm Welcome &amp; Free Play"
+                data-activity="Children are greeted by name and settle into puzzles, wooden blocks, or cozy reading cushions."
+                data-care="Gentle transition with morning wellness check">
+                <span class="rhythm-time">7:30 – 8:45 AM</span>
+                <strong>Warm Welcome &amp; Free Play</strong>
+              </button>
+
+              <button type="button" class="rhythm-tab" role="tab" aria-selected="false"
+                data-time="8:45 – 10:15 AM"
+                data-title="Circle Time, Songs &amp; Phonics"
+                data-activity="Morning weather song, show-and-tell, jolly phonics games, and hands-on sensory table discovery."
+                data-care="Small-group guided learning">
+                <span class="rhythm-time">8:45 – 10:15 AM</span>
+                <strong>Circle Time, Songs &amp; Phonics</strong>
+              </button>
+
+              <button type="button" class="rhythm-tab" role="tab" aria-selected="false"
+                data-time="10:15 – 11:30 AM"
+                data-title="Snack &amp; Sunshine Play Yard"
+                data-activity="Fresh fruit snack followed by tricycles, climbing frames, bubble chasing, and garden watering."
+                data-care="Shaded, cushioned outdoor play area">
+                <span class="rhythm-time">10:15 – 11:30 AM</span>
+                <strong>Snack &amp; Sunshine Play Yard</strong>
+              </button>
+
+              <button type="button" class="rhythm-tab" role="tab" aria-selected="false"
+                data-time="11:30 AM – 2:00 PM"
+                data-title="Nutritious Lunch &amp; Cozy Nap"
+                data-activity="Freshly prepared warm meals together, followed by calm lullabies and restful afternoon sleep."
+                data-care="Fresh linens &amp; supervised rest">
+                <span class="rhythm-time">11:30 AM – 2:00 PM</span>
+                <strong>Nutritious Lunch &amp; Cozy Nap</strong>
+              </button>
+
+              <button type="button" class="rhythm-tab" role="tab" aria-selected="false"
+                data-time="2:00 – 4:30 PM"
+                data-title="Art, Storytime &amp; Home Time"
+                data-activity="Playdough sculpting, picture-book adventures, and tidy-up songs before joyful parent pickup."
+                data-care="Flexible late-pickup care until 5:30 PM">
+                <span class="rhythm-time">2:00 – 4:30 PM</span>
+                <strong>Art, Storytime &amp; Home Time</strong>
+              </button>
+            </div>
+
+            <div class="rhythm-detail" role="tabpanel">
+              <span class="rhythm-detail-time" id="rhythmDetailTime">7:30 – 8:45 AM</span>
+              <h4 id="rhythmDetailTitle">Warm Welcome &amp; Free Play</h4>
+              <p id="rhythmDetailActivity">Children are greeted by name and settle into puzzles, wooden blocks, or cozy reading cushions.</p>
+              <div class="rhythm-care-pill">
+                <span id="rhythmCareNote">Gentle transition with morning wellness check</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="nursery-promises">
+          <div class="promise-item">
+            <div class="promise-icon icon-blue">✓</div>
+            <div>
+              <strong>Safe &amp; Gated Wing</strong>
+              <p>Checked-in pickup list, cushioned play floors, and pediatric first-aid staff.</p>
+            </div>
+          </div>
+          <div class="promise-item">
+            <div class="promise-icon icon-red">✓</div>
+            <div>
+              <strong>Fresh Warm Meals</strong>
+              <p>Balanced porridge, fresh fruits, and warm lunches prepared daily on campus.</p>
+            </div>
+          </div>
+          <div class="promise-item">
+            <div class="promise-icon icon-blue">✓</div>
+            <div>
+              <strong>Loving Caregivers</strong>
+              <p>Patient early-childhood educators who send daily notes to parents.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <a href="../index.html" class="brand">
+          <svg class="brand-crest" viewBox="0 0 48 48" fill="none" aria-hidden="true">
+            <path d="M24 3L42 10V23C42 34.2 34.2 42.3 24 45C13.8 42.3 6 34.2 6 23V10L24 3Z" fill="#1D63DC" stroke="#FFFFFF" stroke-width="2.5"/>
+            <path d="M24 3L42 10V23C42 34.2 34.2 42.3 24 45V3Z" fill="#1B7A43"/>
+            <circle cx="24" cy="22" r="10.5" fill="#FFFFFF"/>
+            <path d="M17.5 27V17.5L24 23L30.5 17.5V27" stroke="#D62828" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+          <div class="brand-text">
+            <span class="brand-name text-white">Mantopal Schools</span>
+            <span class="brand-tagline text-white-soft">Primary, Daycare and Nursery</span>
+          </div>
+        </a>
+        <p class="footer-address">
+          Mantopal Campus Road, Plot 14<br />
+          Open Monday–Friday, 7:30 AM – 5:30 PM
+        </p>
+      </div>
+
+      <div class="footer-links">
+        <h4>Daycare &amp; Nursery</h4>
+        <a href="../nursery/index.html">Nursery Overview &amp; Classes</a>
+        <a href="../nursery/events.html">Nursery Events</a>
+        <a href="../nursery/gallery.html">Nursery Gallery</a>
+      </div>
+
+      <div class="footer-links">
+        <h4>Primary &amp; Admissions</h4>
+        <a href="../primary/index.html">Primary Academics</a>
+        <a href="../primary/clubs.html">Clubs &amp; Houses</a>
+        <a href="../primary/gallery.html">Primary Gallery</a>
+        <a href="../pages/events.html">All School Events</a>
+        <a href="../pages/admissions.html">Admissions</a>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container footer-bottom-inner">
+        <span>&copy; 2026 Mantopal Schools. All rights reserved.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../assets/js/script.js"></script>
+</body>
+</html>

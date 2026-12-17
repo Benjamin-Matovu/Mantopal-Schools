@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mantopal Schools — Events</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../assets/css/styles.css" />
+</head>
+<body>
+  <div class="sticky-header-group">
+    <div class="announcement-bar" id="announcementBar">
+      <div class="container announcement-inner">
+        <span class="announcement-pill">Admissions 2027</span>
+        <p>Now enrolling for <strong>Mantopal Daycare &amp; Nursery</strong> and <strong>Mantopal Primary School</strong>. Open Morning: April 18!</p>
+        <a href="../pages/admissions.html" class="announcement-link">Apply or Book a Visit &rarr;</a>
+        <button type="button" class="announcement-close" id="closeAnnouncement" aria-label="Dismiss announcement">&times;</button>
+      </div>
+    </div>
+
+    <header class="site-header" id="siteHeader">
+      <div class="container nav-container">
+        <a href="../index.html" class="brand">
+          <svg class="brand-crest" viewBox="0 0 48 48" fill="none" aria-hidden="true">
+            <path d="M24 3L42 10V23C42 34.2 34.2 42.3 24 45C13.8 42.3 6 34.2 6 23V10L24 3Z" fill="#1D63DC" stroke="#FFFFFF" stroke-width="2.5"/>
+            <path d="M24 3L42 10V23C42 34.2 34.2 42.3 24 45V3Z" fill="#1B7A43"/>
+            <circle cx="24" cy="22" r="10.5" fill="#FFFFFF"/>
+            <path d="M17.5 27V17.5L24 23L30.5 17.5V27" stroke="#D62828" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+          <div class="brand-text">
+            <span class="brand-name">Mantopal Schools</span>
+            <span class="brand-tagline">Primary, Daycare and Nursery</span>
+          </div>
+        </a>
+
+        <nav class="main-nav" id="mainNav" aria-label="Main Navigation">
+          <div class="nav-dropdown">
+            <button type="button" class="dropdown-trigger nav-pill-nursery" aria-expanded="false">
+              Daycare &amp; Nursery
+              <svg class="dropdown-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+            </button>
+            <div class="dropdown-menu dropdown-blue">
+              <a href="../nursery/index.html" class="dropdown-item">
+                <span class="dd-text"><strong>Overview &amp; Classes</strong><span>Daycare, Baby, Middle &amp; Top</span></span>
+              </a>
+              <a href="../nursery/events.html" class="dropdown-item">
+                <span class="dd-text"><strong>Nursery Events</strong><span>Picnics &amp; open mornings</span></span>
+              </a>
+              <a href="../nursery/gallery.html" class="dropdown-item">
+                <span class="dd-text"><strong>Nursery Gallery</strong><span>Classrooms &amp; play yards</span></span>
+              </a>
+            </div>
+          </div>
+
+          <div class="nav-dropdown">
+            <button type="button" class="dropdown-trigger nav-pill-primary" aria-expanded="false">
+              Primary School
+              <svg class="dropdown-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+            </button>
+            <div class="dropdown-menu dropdown-green">
+              <a href="../primary/index.html" class="dropdown-item">
+                <span class="dd-text"><strong>Academics</strong><span>Lower, Middle &amp; Upper (P1–P7)</span></span>
+              </a>
+              <a href="../primary/clubs.html" class="dropdown-item">
+                <span class="dd-text"><strong>Clubs &amp; Houses</strong><span>STEM, arts &amp; sports</span></span>
+              </a>
+              <a href="../primary/events.html" class="dropdown-item">
+                <span class="dd-text"><strong>Primary Events</strong><span>Sports Day &amp; Science Fair</span></span>
+              </a>
+              <a href="../primary/gallery.html" class="dropdown-item">
+                <span class="dd-text"><strong>Primary Gallery</strong><span>Labs, garden &amp; fields</span></span>
+              </a>
+            </div>
+          </div>
+
+          <a href="../pages/events.html" class="nav-link-plain active">Events</a>
+        </nav>
+
+        <div class="nav-actions">
+          <a href="../pages/admissions.html" class="btn btn-red btn-sm">Admissions</a>
+          <button type="button" class="hamburger" id="hamburgerBtn" aria-label="Toggle navigation menu" aria-expanded="false">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+          </button>
+        </div>
+      </div>
+    </header>
+  </div>
+
+  <main>
+    <section class="section-events">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow eyebrow-red">Mantopal Schools Calendar</span>
+          <h2>Upcoming Events Across Both Campuses</h2>
+          <p>Join us for open mornings, picnics, science fairs, and sports days at Mantopal Schools.</p>
+        </div>
+
+        <div class="filter-bar" role="group" aria-label="Filter events by campus">
+          <button type="button" class="filter-btn active" data-event-filter="all">All Events</button>
+          <button type="button" class="filter-btn" data-event-filter="nursery">Daycare &amp; Nursery</button>
+          <button type="button" class="filter-btn" data-event-filter="primary">Primary School</button>
+        </div>
+
+        <div class="events-grid">
+          <article class="event-card" data-campus="both">
+            <div class="event-date date-red"><span class="month">APR</span><strong class="day">18</strong></div>
+            <div class="event-details">
+              <span class="event-campus-tag">All Mantopal Campuses</span>
+              <h3>Mantopal Family Open Morning</h3>
+              <p>Tour both our Daycare &amp; Nursery wing and Primary classrooms, meet teachers, and enjoy refreshments.</p>
+              <span class="event-time">9:00 AM – 12:30 PM • Main Campus</span>
+            </div>
+          </article>
+
+          <article class="event-card" data-campus="nursery">
+            <div class="event-date date-blue"><span class="month">MAY</span><strong class="day">02</strong></div>
+            <div class="event-details">
+              <span class="event-campus-tag">Daycare &amp; Nursery</span>
+              <h3>Teddy Bear &amp; Storybook Picnic</h3>
+              <p>Nursery families gather on the soft lawn for puppet shows, finger foods, and bubble stations.</p>
+              <span class="event-time">10:00 AM – 12:00 PM • Nursery Lawn</span>
+            </div>
+          </article>
+
+          <article class="event-card" data-campus="primary">
+            <div class="event-date date-green"><span class="month">MAY</span><strong class="day">16</strong></div>
+            <div class="event-details">
+              <span class="event-campus-tag">Primary School</span>
+              <h3>Red &amp; Green House Sports Day</h3>
+              <p>Crimson Lions and Emerald Eagles compete in relays, sack races, and football finals.</p>
+              <span class="event-time">8:30 AM – 2:30 PM • Primary Sports Field</span>
+            </div>
+          </article>
+
+          <article class="event-card" data-campus="primary">
+            <div class="event-date date-green"><span class="month">JUN</span><strong class="day">07</strong></div>
+            <div class="event-details">
+              <span class="event-campus-tag">Primary School</span>
+              <h3>Young Inventors &amp; Science Fair</h3>
+              <p>Primary 1–7 learners present robotics builds, solar models, and eco-projects.</p>
+              <span class="event-time">1:00 PM – 4:00 PM • Primary Assembly Hall</span>
+            </div>
+          </article>
+
+          <article class="event-card" data-campus="nursery">
+            <div class="event-date date-blue"><span class="month">JUN</span><strong class="day">14</strong></div>
+            <div class="event-details">
+              <span class="event-campus-tag">Daycare &amp; Nursery</span>
+              <h3>Top Class Mini-Graduation &amp; Song Day</h3>
+              <p>Celebrating our Top Class learners as they step proudly toward Primary 1!</p>
+              <span class="event-time">9:30 AM – 11:30 AM • Nursery Hall</span>
+            </div>
+          </article>
+        </div>
+
+        <div class="home-bottom-cta">
+          <a href="../nursery/events.html" class="btn btn-blue">Nursery Events &rarr;</a>
+          <a href="../primary/events.html" class="btn btn-green">Primary Events &rarr;</a>
+          <a href="../pages/admissions.html" class="btn btn-red">Admissions &rarr;</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <a href="../index.html" class="brand">
+          <svg class="brand-crest" viewBox="0 0 48 48" fill="none" aria-hidden="true">
+            <path d="M24 3L42 10V23C42 34.2 34.2 42.3 24 45C13.8 42.3 6 34.2 6 23V10L24 3Z" fill="#1D63DC" stroke="#FFFFFF" stroke-width="2.5"/>
+            <path d="M24 3L42 10V23C42 34.2 34.2 42.3 24 45V3Z" fill="#1B7A43"/>
+            <circle cx="24" cy="22" r="10.5" fill="#FFFFFF"/>
+            <path d="M17.5 27V17.5L24 23L30.5 17.5V27" stroke="#D62828" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+          <div class="brand-text">
+            <span class="brand-name text-white">Mantopal Schools</span>
+            <span class="brand-tagline text-white-soft">Primary, Daycare and Nursery</span>
+          </div>
+        </a>
+        <p class="footer-address">
+          Mantopal Campus Road, Plot 14<br />
+          Open Monday–Friday, 7:30 AM – 5:30 PM
+        </p>
+      </div>
+
+      <div class="footer-links">
+        <h4>Daycare &amp; Nursery</h4>
+        <a href="../nursery/index.html">Nursery Overview &amp; Classes</a>
+        <a href="../nursery/events.html">Nursery Events</a>
+        <a href="../nursery/gallery.html">Nursery Gallery</a>
+      </div>
+
+      <div class="footer-links">
+        <h4>Primary &amp; Admissions</h4>
+        <a href="../primary/index.html">Primary Academics</a>
+        <a href="../primary/clubs.html">Clubs &amp; Houses</a>
+        <a href="../primary/gallery.html">Primary Gallery</a>
+        <a href="../pages/events.html">All School Events</a>
+        <a href="../pages/admissions.html">Admissions</a>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container footer-bottom-inner">
+        <span>&copy; 2026 Mantopal Schools. All rights reserved.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../assets/js/script.js"></script>
+</body>
+</html>
