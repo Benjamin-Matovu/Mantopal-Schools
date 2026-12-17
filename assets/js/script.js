@@ -20,32 +20,96 @@ document.addEventListener("DOMContentLoaded", () => {
     }
   });
 
-  // 3. Smooth Dropdowns & Mobile Drawer
+  // 3. Ergonomic Dropdowns (220ms hover grace timer + click-to-pin + Escape) & Mobile Drawer
   const dropdowns = document.querySelectorAll(".nav-dropdown");
   dropdowns.forEach((dropdown) => {
     const trigger = dropdown.querySelector(".dropdown-trigger");
+    let closeTimer = null;
+
+    const openMenu = () => {
+      if (closeTimer) {
+        clearTimeout(closeTimer);
+        closeTimer = null;
+      }
+      dropdowns.forEach((d) => {
+        if (d !== dropdown) {
+          d.classList.remove("is-open");
+          const btn = d.querySelector(".dropdown-trigger");
+          if (btn) btn.setAttribute("aria-expanded", "false");
+        }
+      });
+      dropdown.classList.add("is-open");
+      if (trigger) trigger.setAttribute("aria-expanded", "true");
+    };
+
+    const scheduleClose = () => {
+      if (closeTimer) clearTimeout(closeTimer);
+      closeTimer = setTimeout(() => {
+        dropdown.classList.remove("is-open");
+        if (trigger) trigger.setAttribute("aria-expanded", "false");
+      }, 220);
+    };
 
     dropdown.addEventListener("mouseenter", () => {
-      if (window.innerWidth > 720) dropdown.classList.add("is-open");
+      if (window.innerWidth > 720) openMenu();
     });
 
     dropdown.addEventListener("mouseleave", () => {
-      if (window.innerWidth > 720) dropdown.classList.remove("is-open");
+      if (window.innerWidth > 720) scheduleClose();
     });
 
     if (trigger) {
       trigger.addEventListener("click", (e) => {
         e.stopPropagation();
-        const willOpen = !dropdown.classList.contains("is-open");
-        dropdowns.forEach((d) => d.classList.remove("is-open"));
-        if (willOpen) dropdown.classList.add("is-open");
+        if (dropdown.classList.contains("is-open")) {
+          dropdown.classList.remove("is-open");
+          trigger.setAttribute("aria-expanded", "false");
+        } else {
+          openMenu();
+        }
       });
     }
   });
 
   document.addEventListener("click", () => {
-    dropdowns.forEach((d) => d.classList.remove("is-open"));
+    dropdowns.forEach((d) => {
+      d.classList.remove("is-open");
+      const btn = d.querySelector(".dropdown-trigger");
+      if (btn) btn.setAttribute("aria-expanded", "false");
+    });
   });
+
+  document.addEventListener("keydown", (e) => {
+    if (e.key === "Escape") {
+      dropdowns.forEach((d) => {
+        d.classList.remove("is-open");
+        const btn = d.querySelector(".dropdown-trigger");
+        if (btn) btn.setAttribute("aria-expanded", "false");
+      });
+    }
+  });
+
+  // Scroll-Reveal Animation (Mobbin-inspired blur-to-sharp entrance)
+  const revealTargets = document.querySelectorAll(
+    ".nursery-card, .club-card, .event-card, .quote-card, .gallery-card, .promise-item, .rhythm-box, .stage-panel, .houses-banner"
+  );
+  if ("IntersectionObserver" in window && revealTargets.length > 0) {
+    const observer = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add("is-visible");
+            observer.unobserve(entry.target);
+          }
+        });
+      },
+      { threshold: 0.08 }
+    );
+    revealTargets.forEach((el) => {
+      el.classList.add("reveal-on-scroll");
+      observer.observe(el);
+    });
+  }
 
   const hamburgerBtn = document.getElementById("hamburgerBtn");
   const mainNav = document.getElementById("mainNav");
